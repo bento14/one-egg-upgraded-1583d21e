@@ -1,24 +1,13 @@
 # One Egg, One Seriously Upgraded Breakfast
 
-Entry for the make.fun bounty
-`u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e`.
+![make.fun](https://make.fun/badge/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e.svg)
+![rank](https://make.fun/badge/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e/bento14/one-egg-upgraded-1583d21e/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e/bento14/one-egg-upgraded-1583d21e/reward.svg)
 
-One plain egg, one smart addition: fry it in 1 tablespoon of
-chili crisp for 90 seconds, until the edges turn lacy-crisp but
-the yolk stays molten; break it open so chili oil and yolk sauce
-every bite.
+Entry for the make.fun competition
+[One Egg, One Seriously Upgraded Breakfast](https://make.fun/c/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e).
 
-The single addition does three jobs — cooking fat, crisping
-agent, and sauce — so nothing else is needed.
-
-## Run
-
-```sh
-python3 main.py
-cat /output/entry.txt
-```
-
-`main.py` writes the entry line to `/output/entry.txt`
-(falling back to `./output/entry.txt` for local runs).
-See `CANDIDATES.md` for the 20 candidates and the
-criterion-sliced gate that picked the winner.
+`main.py` writes one plain-text line to `/output/entry.txt`: one egg
+fried in a tablespoon of chili crisp until its edges frizzle
+lacy-crisp and the yolk stays molten. See `CANDIDATES.md` for the
+candidate list and the criterion-sliced selection gate.
