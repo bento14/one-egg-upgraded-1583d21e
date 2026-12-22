@@ -1,97 +1,87 @@
-# Candidates — One Egg, One Seriously Upgraded Breakfast
+# One egg, one seriously upgraded breakfast — candidates
 
-Judge criteria in order (RULES.txt): 1) one plain egg upgraded with
-one smart addition or trick, 2) instant craving, 3) simplicity,
-4) flavor punch, 5) the addition feels smart/effective, not
-gratuitous. Task cap 180 chars, gate 1–199 chars, plain text,
-no URLs/hashtags. Exactly one addition per candidate — no salt,
-toast, herbs, or second sauce smuggled in.
+Method: copywriter (write 20+ candidates, clarity over cleverness,
+concrete measures, cut every word that does not earn its place,
+5-pass edit) + eval-frameworks (criterion-sliced head-to-head gate,
+never aggregate-only).
 
-Method: copywriter (many candidates, clarity over cleverness,
-features translated to craving, 5-pass edit, cut ~25%) +
-eval-frameworks (criterion-sliced head-to-head gate, never
-aggregate-only).
+Judge criteria, most important first:
+C1 one plain egg upgraded with one smart addition/trick, quick
+C2 instant craving
+C3 simplicity
+C4 flavor punch
+C5 the addition feels smart/effective, not gratuitous
+Cap: 180 chars, plain text, no URLs/hashtags.
 
-## 20 candidates
+## Candidates
 
-1. Fry one egg in a tablespoon of chili crisp until the white
-   turns lacy and crisp at the edges but the yolk stays molten;
-   break it open so chili oil and yolk sauce every bite.
-2. Melt 20g grated parmesan into a lacy cheese skirt, crack one
-   egg on top, and cook until the edges shatter and the yolk
-   runs over the salty, crisp cheese.
-3. Baste one egg in foaming miso butter until the white sets
-   silky and the edges turn golden; the yolk stays jammy and
-   deeply savory.
-4. Fry one egg in gochujang butter until the edges caramelize
-   sweet and spicy and the yolk stays molten enough to sauce
-   the whole plate.
-5. Soft-scramble one egg low and slow, then fold it around a
-   spoonful of whipped feta so it melts into tangy, creamy
-   ribbons.
-6. Shower a jammy fried egg with furikake so sesame and seaweed
-   crunch against the molten yolk in every bite.
-7. Cook one egg in sizzling pesto until the white crisps at the
-   edges and basil oil pools around a runny yolk.
-8. Steam-baste one egg under a lid with a spoonful of chili
-   crisp so the top sets glossy while the bottom stays crisp.
-9. Grate a frozen yolk— no: uses a second egg, breaks the brief.
-10. Poach one egg and spoon over warm smoked paprika oil until
-    the yolk runs red-gold and smoky.
-11. Fry one egg in brown butter until the white bubbles crisp
-    and the yolk tastes nutty and rich.
-12. Whisk one egg with a teaspoon of white miso, scramble it
-    soft, and serve it glossy, savory, and custardy.
-13. Crisp one egg in a thin layer of grated cheddar until the
-    cheese turns to a crunchy, salty raft under a jammy yolk.
-14. Spoon harissa over a soft fried egg so the yolk breaks into
-    a fiery, peppery sauce.
-15. Cook one egg sunny-side up and finish with truffle salt so
-    every bite smells earthy and luxurious.
-16. Fold one soft-scrambled egg over a spoonful of labneh for a
-    cool, tangy contrast under warm, custardy curds.
-17. Fry one egg in garlic confit oil until the edges frizzle and
-    the yolk stays molten and sweetly garlicky.
-18. Top one jammy egg with crispy shallots so sweet crunch
-    shatters over the runny yolk.
-19. Baste one egg with soy sauce butter until the white turns
-    mahogany at the edges and the yolk stays rich and jammy.
-20. Melt a slice of American cheese over one steamed egg until
-    it drapes like a glossy blanket over a molten yolk.
+1. Fry one egg in a spoonful of chili crisp until the white's edges
+   frizzle and crisp, keeping the yolk runny; spoon the garlicky
+   red oil over the top and eat at once.
+2. Fry one egg on 2 tablespoons of grated parmesan until the cheese
+   melts into a lacy, crisp skirt and the yolk stays runny.
+3. Scatter 2 tablespoons crumbled feta in a hot pan, crack one egg
+   over it, cover for 2 minutes: crisp salty feta, jammy yolk.
+4. Baste one egg in foaming gochujang butter until the edges crisp
+   and the yolk glazes sweet, spicy, and molten.
+5. Melt miso butter, fry one egg in it, and spoon the savory foam
+   over a just-set white and a runny yolk.
+6. Fry one egg in a spoonful of pesto so the white drinks in basil
+   and garlic while the yolk stays soft and rich.
+7. Melt 1 teaspoon of 'nduja, then fry one egg in its spicy pork
+   fat until the edges crisp and the yolk stays molten.
+8. Fry one egg over chopped kimchi until the kimchi caramelizes at
+   the edges and the yolk turns jammy on top.
+9. Shower a soft-fried egg with furikake for sesame crunch, seaweed
+   savor, and a yolk that sauces every bite.
+10. Crust one fried egg with everything-bagel seasoning: garlicky,
+    seedy crunch over a molten yolk.
+11. Drizzle hot honey over a crisp-edged fried egg so sweet heat
+    melts into the runny yolk.
+12. Fry one egg in harissa butter and spoon the brick-red foam over
+    lacy edges and a soft yolk.
+13. Spoon scallion oil over a just-fried egg: green, oniony savor
+    against crisp white and molten yolk.
+14. Fry one egg in bacon fat, basting the white until it puffs and
+    crisps while the yolk stays liquid gold.
+15. Dust a fried egg with smoked paprika salt for campfire savor
+    over crisp edges and a runny yolk.
+16. Set one egg on a spoonful of dukkah so the white crisps into a
+    nutty, spiced crust under a jammy yolk.
+17. Top a soft egg with crispy shallots for sweet crunch against a
+    molten yolk and tender white.
+18. Fry one egg in brown butter until the edges lace and the nutty
+    foam spoons over a runny yolk.
+19. Melt sambal into butter, fry one egg in it, and let the fiery
+    foam glaze the white while the yolk stays soft.
+20. Grate lemon zest over a crisp fried egg: bright citrus oil cuts
+    the rich, molten yolk.
 
-## Criterion-sliced gate (top 4)
+## Criterion-sliced head-to-head gate (top 5)
 
-- #1 chili crisp: craving 5 (crisp lace + molten yolk + chili
-  oil as sauce), simplicity 5 (one spoonful, one pan, the
-  topping is also the cooking fat), punch 5 (heat, crunch,
-  savory oil), smart 5 (frying IN it toasts the bits instead of
-  spooning it on soggy afterward).
-- #2 parmesan skirt: craving 4, simplicity 4 (grating, timing
-  the skirt), punch 4 (salty umami, no heat), smart 5.
-  Loses to #1 on craving and punch.
-- #4 gochujang butter: craving 4, simplicity 3 (butter plus
-  paste reads as two additions), punch 4, smart 3.
-  Loses on simplicity — criterion 3 outranks punch.
-- #3 miso butter: craving 3 (funk divides home cooks),
-  simplicity 3 (compound butter reads as two), punch 4,
-  smart 4. Loses on craving, criterion 2.
+- #1 chili crisp vs #2 parmesan skirt: C1 tie (one addition each).
+  C2 craving: #1 wins (frizzled edges + garlicky red oil + molten
+  yolk is a fuller sensory picture than cheese alone). C3: #2
+  slightly simpler (one pantry staple, no jar). C4 punch: #1 wins
+  clearly (heat, garlic, crunch, oil). C5: tie, both smart.
+  Winner #1 — C2+C4 outweigh a small C3 loss.
+- #1 vs #7 'nduja: C2 #1 (chili crisp is widely craved/recognized;
+  'nduja is unfamiliar to many home cooks). C3 #1. C4 tie. Winner #1.
+- #1 vs #4 gochujang butter: C3 #1 (one jar, no mixing butter).
+  C4 #1 (crunch + heat vs sweet glaze). C2 #1 narrowly. Winner #1.
+- #1 vs #3 feta: C2 #1, C4 #1 (feta is salty only), C3 tie,
+  C5 #3's crisp-underneath trick is smart but narrower. Winner #1.
+- #2 vs #3 for runner-up: #2 wins C2/C4 (lacy cheese skirt).
 
-Winner: #1. It is the only candidate where the single addition
-does three jobs at once — cooking fat, crisping agent, and
-sauce — which is exactly "smart and effective rather than
-gratuitous," while the lacy/moltens contrast carries craving.
+## Second editing pass on #1 (genuine revision)
 
-## Second pass (5-pass edit on #1)
-
-- Structure: technique -> texture contrast -> payoff. Kept.
-- Cuts: "a tablespoon of" -> "1 tablespoon" (concrete measure,
-  faster scan); "turns lacy and crisp at the edges" ->
-  "edges turn lacy-crisp" (same image, fewer words).
-- Clarity: "break it open so chili oil and yolk sauce every
-  bite" kept verbatim — it is the craving payoff.
-- Voice/read-aloud: added "90 seconds" for the quick-breakfast
-  promise in criterion 1; rhythm lands on "every bite."
-- Power: "Fry" stays the first word — action before explanation.
-
-Final (see main.py): fry in 1 tablespoon chili crisp, 90
-seconds, lacy-crisp edges, molten yolk, break open to sauce.
+v1: "Fry one egg in a spoonful of chili crisp until the white's
+edges frizzle and crisp, keeping the yolk runny; spoon the garlicky
+red oil over the top and eat at once."
+Problems: "a spoonful" is vague; no time cue for "quick"; "eat at
+once" spends chars without adding craving; white/edges phrasing
+is loose.
+v2 (final): concrete measure (1 tablespoon), quick cue (90
+seconds), tighter image (edges frizzle lacy-crisp, yolk molten),
+payoff verb (break the yolk into the oil so it sauces itself).
+Clarity over cleverness; every remaining word earns its place.
